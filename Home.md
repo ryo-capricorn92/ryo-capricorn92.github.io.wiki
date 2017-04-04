@@ -4,4 +4,4 @@ Welcome to the ryo-capricorn92.github.io wiki!
 - [pokemon-typing](https://ryo-capricorn92.github.io/pokemon-typing/)
 
 ## Blog Posts
-- [Clean Code]()
+- [Clean Code](Clean-Code)
