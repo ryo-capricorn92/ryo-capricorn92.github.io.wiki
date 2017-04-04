@@ -263,6 +263,7 @@ function test(){
 function test() {
   // do something
 }
+```
 
 **2.** There should not be a space between the function name (or the function keyword, when not using `var`).
 #### Bad 
